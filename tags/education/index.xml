@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Education on Openinx Blog</title>
-    <link>http://localhost:1313/tags/education/</link>
+    <link>https://openinx.github.io/tags/education/</link>
     <description>Recent content in Education on Openinx Blog</description>
     <image>
       <title>Openinx Blog</title>
-      <url>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
-      <link>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+      <url>https://openinx.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://openinx.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>en</language>
     <lastBuildDate>Sun, 13 Dec 2026 19:40:00 -0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/education/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://openinx.github.io/tags/education/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>A Story of a QR Code</title>
-      <link>http://localhost:1313/posts/2026-12-13-a-story-of-a-qr-code/</link>
+      <link>https://openinx.github.io/posts/2026-12-13-a-story-of-a-qr-code/</link>
       <pubDate>Sun, 13 Dec 2026 19:40:00 -0800</pubDate>
-      <guid>http://localhost:1313/posts/2026-12-13-a-story-of-a-qr-code/</guid>
+      <guid>https://openinx.github.io/posts/2026-12-13-a-story-of-a-qr-code/</guid>
       <description>My wife was on call this weekend, so she had to stay by her computer and handle emergencies at a moment&amp;rsquo;s notice. Instead of heading out for our usual hike, we stayed home. After breakfast, I was happily reading a novel my wife had recently brought back from China, while our older daughter sat beside me with her favorite book, Mi Xiaoquan&amp;rsquo;s Brain Teasers.
 She turned to a page with a QR code printed on it, inviting readers to follow the author and buy more books.</description>
     </item>

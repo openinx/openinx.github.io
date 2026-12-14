@@ -2,171 +2,171 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Openinx Blog</title>
-    <link>http://localhost:1313/</link>
+    <link>https://openinx.github.io/</link>
     <description>Recent content on Openinx Blog</description>
     <image>
       <title>Openinx Blog</title>
-      <url>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
-      <link>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+      <url>https://openinx.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://openinx.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>en</language>
     <lastBuildDate>Sun, 13 Dec 2026 19:40:00 -0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://openinx.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>A Story of a QR Code</title>
-      <link>http://localhost:1313/posts/2026-12-13-a-story-of-a-qr-code/</link>
+      <link>https://openinx.github.io/posts/2026-12-13-a-story-of-a-qr-code/</link>
       <pubDate>Sun, 13 Dec 2026 19:40:00 -0800</pubDate>
-      <guid>http://localhost:1313/posts/2026-12-13-a-story-of-a-qr-code/</guid>
+      <guid>https://openinx.github.io/posts/2026-12-13-a-story-of-a-qr-code/</guid>
       <description>My wife was on call this weekend, so she had to stay by her computer and handle emergencies at a moment&amp;rsquo;s notice. Instead of heading out for our usual hike, we stayed home. After breakfast, I was happily reading a novel my wife had recently brought back from China, while our older daughter sat beside me with her favorite book, Mi Xiaoquan&amp;rsquo;s Brain Teasers.
 She turned to a page with a QR code printed on it, inviting readers to follow the author and buy more books.</description>
     </item>
     <item>
       <title>Thoughts of SaaS services</title>
-      <link>http://localhost:1313/posts/2025-05-11-new-us-saas/</link>
+      <link>https://openinx.github.io/posts/2025-05-11-new-us-saas/</link>
       <pubDate>Sun, 11 May 2025 20:22:24 -0700</pubDate>
-      <guid>http://localhost:1313/posts/2025-05-11-new-us-saas/</guid>
+      <guid>https://openinx.github.io/posts/2025-05-11-new-us-saas/</guid>
       <description>I have been working at a US company for almost a month recently. An interesting fact is that I have counted the SaaS services I have used for specific scenarios since joining, and surprisingly, there are as many as 23 of them. All of these SaaS services are provided by third-party companies. In other words, Databricks is a customer of all these companies. This aroused my curiosity and made me want to learn about the situation of these companies.</description>
     </item>
     <item>
       <title>What I learned from ByteDance</title>
-      <link>http://localhost:1313/posts/2025-05-04-review-bytedance-journey/</link>
+      <link>https://openinx.github.io/posts/2025-05-04-review-bytedance-journey/</link>
       <pubDate>Sun, 04 May 2025 23:16:23 -0700</pubDate>
-      <guid>http://localhost:1313/posts/2025-05-04-review-bytedance-journey/</guid>
+      <guid>https://openinx.github.io/posts/2025-05-04-review-bytedance-journey/</guid>
       <description>I recently had the pleasure of joining Databricks, but I often reflect on my profoundly rewarding experience at ByteDance. Before joining ByteDance, I was a software engineer who had written code for a decade. My core responsibility was to tackle system design and code development for complex software while ensuring robust operations in production environments. At ByteDance, however, I led a 16-person technical team (mostly Senior+ engineers) responsible for building the competitiveness of ByteDance’s public cloud EMR open-source engines—a role that was immensely challenging yet transformative for me.</description>
     </item>
     <item>
       <title>Iceberg Summit 2025 - Part 2</title>
-      <link>http://localhost:1313/posts/2025-04-11-iceberg-summit-2025-2/</link>
+      <link>https://openinx.github.io/posts/2025-04-11-iceberg-summit-2025-2/</link>
       <pubDate>Fri, 11 Apr 2025 21:56:43 -0700</pubDate>
-      <guid>http://localhost:1313/posts/2025-04-11-iceberg-summit-2025-2/</guid>
+      <guid>https://openinx.github.io/posts/2025-04-11-iceberg-summit-2025-2/</guid>
       <description>This is the second article of my thoughts for Iceberg Summit 2025 (Here is Part-1), which is not limited to Iceberg but focuses on Data Lake. I am trying to share what these creative teams are doing in this field, why it is a problem, what the solution is, and how it will develop in the future. These insights come from various sharing, discussions, and debates, but are limited by my personal understanding.</description>
     </item>
     <item>
       <title>Iceberg Summit 2025 - Part 1</title>
-      <link>http://localhost:1313/posts/2025-04-10-iceberg-summit-2025-1/</link>
+      <link>https://openinx.github.io/posts/2025-04-10-iceberg-summit-2025-1/</link>
       <pubDate>Thu, 10 Apr 2025 17:12:24 -0700</pubDate>
-      <guid>http://localhost:1313/posts/2025-04-10-iceberg-summit-2025-1/</guid>
+      <guid>https://openinx.github.io/posts/2025-04-10-iceberg-summit-2025-1/</guid>
       <description>I attended the Apache Iceberg Summit 2025 in the US in the past two days. The conference was held at the Hyatt Regency Hotel next to Union Square in downtown San Francisco. This time, two floors of the hotel were rented as the venue. Mainstream companies in the Data field are basically sponsors of the conference, including AWS, Databricks, Snowflake, Cloudera, Dremio, Microsoft, Airbyte, CelerData, Confluent, eltloop, Google, IMB, Minio, Qlik, Redpanda, Starburst, StreamNative, e6data, daft, PuppyGraph, RisingWave, Telmai, wherobots.</description>
     </item>
     <item>
       <title>About</title>
-      <link>http://localhost:1313/about/</link>
+      <link>https://openinx.github.io/about/</link>
       <pubDate>Sun, 17 Jul 2022 11:07:35 +0800</pubDate>
-      <guid>http://localhost:1313/about/</guid>
+      <guid>https://openinx.github.io/about/</guid>
       <description>Hi, I&amp;rsquo;m Zheng Hu — a Staff Software Engineer with deep roots in big data infrastructure and open-source communities. I&amp;rsquo;m a PMC member of Apache HBase and Apache Iceberg, and the author of the book &amp;lsquo;HBase Principles and Practice&amp;rsquo;. Over the past decade, I&amp;rsquo;ve worked at Databricks, ByteDance, Alibaba Cloud, Xiaomi, and more, building large-scale systems in cloud data platforms, distributed filesystems, and data lake analytics.
 Currently, I&amp;rsquo;m at Databricks, working on the lakehouse platform and open-source data technologies.</description>
     </item>
     <item>
       <title>SQL Server&#39;s Column Store Update Design</title>
-      <link>http://localhost:1313/posts/2022-07-01-realtime-update-in-columar-table/</link>
+      <link>https://openinx.github.io/posts/2022-07-01-realtime-update-in-columar-table/</link>
       <pubDate>Fri, 01 Jul 2022 12:00:24 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2022-07-01-realtime-update-in-columar-table/</guid>
+      <guid>https://openinx.github.io/posts/2022-07-01-realtime-update-in-columar-table/</guid>
       <description>I recently read Microsoft&amp;rsquo;s 2015 VLDB paper, Real-Time Analytical Processing with SQL Server [1]. SQL Server was among the earlier products to ship and productionize an HTAP row/column update design. Row-store (row-wise index) tradeoffs for OLTP are well understood; efficient millisecond-scale column store updates have several designs in the wild—Kudu [2], Positional Delta Tree [3], and others—but they receive far less discussion than row stores. After a careful review of SQL Server&amp;rsquo;s approach, I find it worth sharing.</description>
     </item>
     <item>
       <title>PingCAP Hackathon 2019</title>
-      <link>http://localhost:1313/posts/2019-10-26-pingcap-hackthon2019/</link>
+      <link>https://openinx.github.io/posts/2019-10-26-pingcap-hackthon2019/</link>
       <pubDate>Sat, 26 Oct 2019 13:16:43 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-10-26-pingcap-hackthon2019/</guid>
+      <guid>https://openinx.github.io/posts/2019-10-26-pingcap-hackthon2019/</guid>
       <description>I joined TiDB&amp;rsquo;s Hackathon 2019 and finally have time to write this recap.
 A 48-hour hackathon around TiDB: build a demo, present in six minutes. Scoring weights practicality, ease of use, and performance for TiDB (40%), completeness (30%), innovation (20%), and presentation (10%).
 Our team of three: captain Yi Wu from PingCAP&amp;rsquo;s US office (ex-Facebook RocksDB, now RocksDB at PingCAP), and Bokang Zhang in Beijing (TiKV). All three work on storage, so we aimed at the bottom of the stack.</description>
     </item>
     <item>
       <title>A Journey to Optimize HBase 2.x Write Performance</title>
-      <link>http://localhost:1313/posts/2019-09-10-tuning-the-hbase-2-write-performance/</link>
+      <link>https://openinx.github.io/posts/2019-09-10-tuning-the-hbase-2-write-performance/</link>
       <pubDate>Tue, 10 Sep 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-09-10-tuning-the-hbase-2-write-performance/</guid>
+      <guid>https://openinx.github.io/posts/2019-09-10-tuning-the-hbase-2-write-performance/</guid>
       <description>How good is HBase 2.x write performance? Let&amp;rsquo;s benchmark it.
 Test environment: five-node cluster; each node has twelve 800GB SSDs, 24 CPU cores, 128GB RAM. HBase and HDFS are co-located—RegionServer and DataNode on the same host for better write locality (at least one replica local). Software: HBase 2.1.2, HDFS 2.6.0, OpenJDK 1.8.0_202.
 Per RegionServer we use 50GB heap and 50GB off-heap (100GB total)—heap mainly for memstore (~36GB), off-heap mainly for BucketCache (~36GB).</description>
     </item>
     <item>
       <title>Future Work Worth Pursuing for HBase 2.x in the Community</title>
-      <link>http://localhost:1313/posts/2019-07-15-future-work-for-hbase2.x/</link>
+      <link>https://openinx.github.io/posts/2019-07-15-future-work-for-hbase2.x/</link>
       <pubDate>Fri, 06 Sep 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-07-15-future-work-for-hbase2.x/</guid>
+      <guid>https://openinx.github.io/posts/2019-07-15-future-work-for-hbase2.x/</guid>
       <description>HBase 2.0.0 shipped on April 30, 2018—about 15 months ago as of this writing. HBase 2.0.x is EOL with no further releases. HBase 2.1 is at 2.1.6 and likely will not be maintained much longer. Stable 2.x lines will be 2.2.x and 2.3.x, especially 2.2.x as the version battle-tested at large shops.
 Work I think deserves focus on HBase 2.x:
 Procedure V2 and Assignment V2 give distributed workflows atomicity through a framework—a pain point in 1.</description>
     </item>
     <item>
       <title>Recommending Our Book: HBase Principles and Practice</title>
-      <link>http://localhost:1313/posts/2019-09-06-hbase-princple-and-practice/</link>
+      <link>https://openinx.github.io/posts/2019-09-06-hbase-princple-and-practice/</link>
       <pubDate>Fri, 06 Sep 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-09-06-hbase-princple-and-practice/</guid>
+      <guid>https://openinx.github.io/posts/2019-09-06-hbase-princple-and-practice/</guid>
       <description>After working in the Apache HBase community for a while, I noticed a few relentlessly productive leaders: Michael Stack, contributing day in and day out for a decade, and Duo Zhang, recently promoted to HBase project chair. Stack—a senior engineer I could call &amp;ldquo;uncle&amp;rdquo; by age—works across my entire day: morning mail shows a JIRA reply, afternoon another patch, late night comments on someone else&amp;rsquo;s patch. Duo Zhang—&amp;ldquo;Duo God&amp;rdquo; in Lei Jun&amp;rsquo;s blog—sits to my right.</description>
     </item>
     <item>
       <title>HBaseConAsia 2019 Is Coming</title>
-      <link>http://localhost:1313/posts/2019-07-08-hbaseconasia2019-is-coming/</link>
+      <link>https://openinx.github.io/posts/2019-07-08-hbaseconasia2019-is-coming/</link>
       <pubDate>Mon, 08 Jul 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-07-08-hbaseconasia2019-is-coming/</guid>
+      <guid>https://openinx.github.io/posts/2019-07-08-hbaseconasia2019-is-coming/</guid>
       <description>The third Apache HBaseConAsia summit takes place in Beijing on July 20. As the Apache HBase community&amp;rsquo;s premier user conference in Asia, HBaseCon has run since 2012. More than 20 experts and community leaders from leading internet and big-data companies will share the latest on HBase and the surrounding ecosystem.
 Apache HBase is a highly available, high-performance, multi-version distributed NoSQL database on Apache Hadoop—Google Bigtable&amp;rsquo;s open-source counterpart. It delivers fast random read/write at scale on commodity servers.</description>
     </item>
     <item>
       <title>A Primer on HBase Filters</title>
-      <link>http://localhost:1313/posts/2019-07-02-blog-for-filter-list/</link>
+      <link>https://openinx.github.io/posts/2019-07-02-blog-for-filter-list/</link>
       <pubDate>Tue, 02 Jul 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-07-02-blog-for-filter-list/</guid>
+      <guid>https://openinx.github.io/posts/2019-07-02-blog-for-filter-list/</guid>
       <description>Motivation
 Databases need flexible query patterns. A KV store with only Get, Put, and Scan would frustrate users—real workloads are richer. For orders: &amp;ldquo;this user&amp;rsquo;s orders in the last three months&amp;rdquo; needs at least (1) filter by user and (2) filter by time range, combined with AND. Scanning the whole table on the client and filtering locally would crush the cluster. Server-side filters are required.
 You also see OR, e.g. orders for Alice or Bob in the last three months—AND vs OR, often mixed.</description>
     </item>
     <item>
       <title>Nebula Beijing Meetup Summary</title>
-      <link>http://localhost:1313/posts/2019-06-29-nebula-meetup/</link>
+      <link>https://openinx.github.io/posts/2019-06-29-nebula-meetup/</link>
       <pubDate>Sat, 29 Jun 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-06-29-nebula-meetup/</guid>
+      <guid>https://openinx.github.io/posts/2019-06-29-nebula-meetup/</guid>
       <description>Nebula held its second Beijing meetup in Jingdong Beichen. CEO Xiaomeng Ye led Geobase, Ant Financial&amp;rsquo;s graph database. Two technical directors—Heng Chen and Fenglin Hou (dutor)—drive storage (similar to TiKV) and the query engine (similar to TiDB), respectively.
 The architecture separates storage and compute. The compute layer is SQL-like, with Go syntax for edge hops and pipelines to simplify nested subqueries. Storage is key-value with static hash partitioning by key (no dynamic partitioning yet).</description>
     </item>
     <item>
       <title>Further GC optimization for HBase3.x: Reading HFileBlock into offheap directly</title>
-      <link>http://localhost:1313/posts/2019-06-23-offheap-block-reading/</link>
+      <link>https://openinx.github.io/posts/2019-06-23-offheap-block-reading/</link>
       <pubDate>Sun, 23 Jun 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-06-23-offheap-block-reading/</guid>
+      <guid>https://openinx.github.io/posts/2019-06-23-offheap-block-reading/</guid>
       <description>In HBASE-21879, we redesigned the offheap read path: read the HFileBlock from HDFS to pooled offheap ByteBuffers directly, while before HBASE-21879 we just read the HFileBlock to heap which would still lead to high GC pressure.
 After few months of development and testing, all subtasks have been resovled now except the HBASE-21946 (It depends on HDFS-14483 and our HDFS teams are working on this, we expect the HDFS-14483 to be included in hadoop 2.</description>
     </item>
     <item>
       <title>From HBase Off-Heap to Netty Memory Management</title>
-      <link>http://localhost:1313/posts/2019-02-23-netty-memory-management/</link>
+      <link>https://openinx.github.io/posts/2019-02-23-netty-memory-management/</link>
       <pubDate>Sat, 23 Feb 2019 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2019-02-23-netty-memory-management/</guid>
+      <guid>https://openinx.github.io/posts/2019-02-23-netty-memory-management/</guid>
       <description>HBase Off-Heap Today
 HBase is a widely used distributed NoSQL database. Many workloads—feeds, ads, and similar—demand high throughput and low latency. HBase 2.0 off-heaped the core read and write paths: allocations go to JVM off-heap memory, which is not GC-managed and must be freed explicitly. On the write path, request buffers are allocated off-heap until data is written to the WAL and memstore. The memstore&amp;rsquo;s ConcurrentSkipListMap holds references to cells, not cell bodies; actual data lives in MSLAB chunks for easier off-heap management.</description>
     </item>
     <item>
       <title>HBaseCon West 2018 Talk - HBase Practice at Xiaomi</title>
-      <link>http://localhost:1313/posts/2018-06-18-hbaseconwest2018/</link>
+      <link>https://openinx.github.io/posts/2018-06-18-hbaseconwest2018/</link>
       <pubDate>Mon, 18 Jun 2018 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2018-06-18-hbaseconwest2018/</guid>
+      <guid>https://openinx.github.io/posts/2018-06-18-hbaseconwest2018/</guid>
       <description>HBaseConWest2018 was held on June 18 in San Jose, California, hosted by Hortonworks. Attending HBaseCon West in Silicon Valley each year has become routine for the Xiaomi HBase team—our community presence is well known (seven HBase Committers, two PMC members), and the company is willing to share a year-in-review of internal practice and community contributions.
 In 2018 we submitted the talk &amp;ldquo;HBase Practice at Xiaomi,&amp;rdquo; spent considerable effort preparing it, and rehearsed in English three times internally.</description>
     </item>
     <item>
       <title>Becoming an HBase Committer</title>
-      <link>http://localhost:1313/posts/2017-10-22-become-hbase-committer/</link>
+      <link>https://openinx.github.io/posts/2017-10-22-become-hbase-committer/</link>
       <pubDate>Sun, 22 Oct 2017 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2017-10-22-become-hbase-committer/</guid>
+      <guid>https://openinx.github.io/posts/2017-10-22-become-hbase-committer/</guid>
       <description>On October 20, I accepted an invitation from the Apache HBase community and became an HBase Committer. At Xiaomi I maintain our internal HBase branch and production clusters, and the company already had six HBase Committers—including one PMC member—so becoming a Committer was a natural next step rather than something extraordinary. Compared with someone doing HBase at a company with no Committers, it takes considerably more time and effort.
 Some observations about the community:</description>
     </item>
     <item>
       <title>HBase Region Balance in Practice</title>
-      <link>http://localhost:1313/posts/2016-06-21-hbase-balance/</link>
+      <link>https://openinx.github.io/posts/2016-06-21-hbase-balance/</link>
       <pubDate>Wed, 28 Jun 2017 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2016-06-21-hbase-balance/</guid>
+      <guid>https://openinx.github.io/posts/2016-06-21-hbase-balance/</guid>
       <description>HBase is a distributed key-value database that supports automatic load balancing. With the balance switch (balance_switch) enabled, the HMaster process automatically selects regions according to a specified policy and assigns them to RegionServers with lower load. The official distribution currently supports two region-selection policies: DefaultLoadBalancer and StochasticLoadBalancer, both described in detail below. Because all HBase data (including HLog, meta, HStoreFile, and so on) is written to HDFS, region moves are very lightweight.</description>
     </item>
     <item>
       <title>HBaseCon West 2017 Session Notes</title>
-      <link>http://localhost:1313/posts/2017-06-28-hbaseconwest2017/</link>
+      <link>https://openinx.github.io/posts/2017-06-28-hbaseconwest2017/</link>
       <pubDate>Wed, 28 Jun 2017 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2017-06-28-hbaseconwest2017/</guid>
+      <guid>https://openinx.github.io/posts/2017-06-28-hbaseconwest2017/</guid>
       <description>Notes on HBaseCon West 2017 presentations:
 1. HBase at Xiaomi
 Presented jointly by Zhe Yang and Guanghao Zhang—both became HBase Committers in 2016 (Xiaomi has produced eight HBase Committers in total, including two PMC members, and has resolved hundreds of issues). Highlights included:
@@ -174,32 +174,32 @@ Lessons from upgrading clusters from 0.94 to 0.98. Experience using G1GC for int
     </item>
     <item>
       <title>HBase HLog Replay Ordering Inconsistency</title>
-      <link>http://localhost:1313/posts/2016-06-13-hbase-replicate-hlog/</link>
+      <link>https://openinx.github.io/posts/2016-06-13-hbase-replicate-hlog/</link>
       <pubDate>Mon, 13 Jun 2016 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2016-06-13-hbase-replicate-hlog/</guid>
+      <guid>https://openinx.github.io/posts/2016-06-13-hbase-replicate-hlog/</guid>
       <description>In an HBase master-slave replication cluster, as shown on the left in the figure below, Region-Server-X and Region-Server-Y are two RegionServers in the master cluster. Under normal conditions, writes to Region-A append logs to Hlog-X on Region-Server-X, and Region-Server-X asynchronously applies those HLog entries in batches to the slave cluster. If Region-Server-X then crashes, Region-A is taken over by Region-Server-Y. Subsequent writes to Region-A append logs to Hlog-Y, while Region-Server-Y starts a new thread to replay Hlog-X.</description>
     </item>
     <item>
       <title>TokuDB&#39;s Multi-Version Concurrency Control (MVCC)</title>
-      <link>http://localhost:1313/posts/2015-12-13-ft-mvcc/</link>
+      <link>https://openinx.github.io/posts/2015-12-13-ft-mvcc/</link>
       <pubDate>Sun, 13 Dec 2015 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2015-12-13-ft-mvcc/</guid>
+      <guid>https://openinx.github.io/posts/2015-12-13-ft-mvcc/</guid>
       <description>This article covers transaction isolation in TokuDB. The source implementation is complex; for clarity, we focus on the most essential parts and omit minor details.
 Background In traditional relational databases (Oracle, MySQL, SQL Server, and others), transactions are central to both engineering and discussion. The core properties of a transaction are ACID. A (atomicity) means a transaction&amp;rsquo;s sub-operations have only two outcomes: all succeed on commit, or all are undone on rollback.</description>
     </item>
     <item>
       <title>TokuDB&#39;s Index Structure: Fractal Tree Implementation</title>
-      <link>http://localhost:1313/posts/2015-11-25-ft-index-implement/</link>
+      <link>https://openinx.github.io/posts/2015-11-25-ft-index-implement/</link>
       <pubDate>Wed, 25 Nov 2015 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2015-11-25-ft-index-implement/</guid>
+      <guid>https://openinx.github.io/posts/2015-11-25-ft-index-implement/</guid>
       <description>This article analyzes TokuDB&amp;rsquo;s index structure—the fractal tree—from an engineering implementation perspective. It describes the on-disk storage layout of ft-index in detail, how ft-index implements point queries, range queries, and insert/delete/update operations, and throughout the discussion attempts a detailed comparison with InnoDB&amp;rsquo;s B+ tree from multiple angles.
 Introduction to the Fractal Tree The fractal tree is a write-optimized on-disk index data structure. In general, fractal trees offer good write performance (insert/update/delete) while still providing read performance close to that of a B+ tree.</description>
     </item>
     <item>
       <title>Vitess Explained</title>
-      <link>http://localhost:1313/posts/2015-02-02-vitess-analysis/</link>
+      <link>https://openinx.github.io/posts/2015-02-02-vitess-analysis/</link>
       <pubDate>Mon, 02 Feb 2015 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2015-02-02-vitess-analysis/</guid>
+      <guid>https://openinx.github.io/posts/2015-02-02-vitess-analysis/</guid>
       <description>Online version: PPT
 This is a technical talk on Vitess I gave internally at my company. The main topics are:
 Vitess feature modules, capabilities, and system architecture Vitess sharding approach SQL syntax supported by Vitess How Vitess resharding works Vitess data backup internals Pros and cons of Vitess compared with traditional relational databases and NoSQL A side note
@@ -207,26 +207,26 @@ To try building an online PPT with Markdown, I experimented with a few options.<
     </item>
     <item>
       <title>Google 2015 Campus Hiring Written Test — Round B</title>
-      <link>http://localhost:1313/posts/2014-09-16-google-apac-2015-test-round-b/</link>
+      <link>https://openinx.github.io/posts/2014-09-16-google-apac-2015-test-round-b/</link>
       <pubDate>Tue, 16 Sep 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-09-16-google-apac-2015-test-round-b/</guid>
+      <guid>https://openinx.github.io/posts/2014-09-16-google-apac-2015-test-round-b/</guid>
       <description>I took Google&amp;rsquo;s online campus hiring written test yesterday. Skip algorithms for a day and your skills slide right back down.
 Problem A. Password Attacker Description How many passwords of length M can be formed from N distinct characters, such that every password uses all N characters at least once?
 Solution 1: Brute Force For each solution to the equation below, add the number of distinct permutations. If one solution is X1, &amp;hellip;, Xn, that group contributes M!</description>
     </item>
     <item>
       <title>How LevelDB Compaction Works</title>
-      <link>http://localhost:1313/posts/2014-08-17-leveldb-compaction/</link>
+      <link>https://openinx.github.io/posts/2014-08-17-leveldb-compaction/</link>
       <pubDate>Tue, 16 Sep 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-08-17-leveldb-compaction/</guid>
+      <guid>https://openinx.github.io/posts/2014-08-17-leveldb-compaction/</guid>
       <description>Basic LevelDB constraints With the default options, LevelDB follows these basic constraints:
 LevelDB has 7 levels: 0, 1, 2, 3, 4, 5, and 6. SSTables on level 0 are about 4 MB each. On level i (i &amp;gt; 0), each SSTable is at most 2 MB. Level 0 ideally has 4 SSTables, should stay within 8, and must not exceed 12. The total storage used by all SSTables on level i (i &amp;gt; 0) should stay around 10^i MB.</description>
     </item>
     <item>
       <title>LeetCode 151 Summary</title>
-      <link>http://localhost:1313/posts/2014-07-20-leetcode-151-finished/</link>
+      <link>https://openinx.github.io/posts/2014-07-20-leetcode-151-finished/</link>
       <pubDate>Sun, 20 Jul 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-07-20-leetcode-151-finished/</guid>
+      <guid>https://openinx.github.io/posts/2014-07-20-leetcode-151-finished/</guid>
       <description>After grinding LeetCode for several days, I finally finished. Code is here.
 Reverse Words in a String Simulation on strings
 Evaluate Reverse Polish Notation Simulation — evaluate postfix expressions
@@ -234,18 +234,18 @@ Max Points on a Line Given N points in the plane, find a line that passes throug
     </item>
     <item>
       <title>Kazoo, the ZooKeeper Python Client</title>
-      <link>http://localhost:1313/posts/2014-06-07-learning-from-kazoo/</link>
+      <link>https://openinx.github.io/posts/2014-06-07-learning-from-kazoo/</link>
       <pubDate>Sat, 07 Jun 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-06-07-learning-from-kazoo/</guid>
+      <guid>https://openinx.github.io/posts/2014-06-07-learning-from-kazoo/</guid>
       <description>Zookeeper hardly needs an introduction — it is a distributed coordination service. A few questions I was curious about:
 How does ZooKeeper implement asynchronous watcher callbacks? (code-level details) How does ZooKeeper implement distributed locks? How do Queue, barrier, and similar recipes work? I read the Python client kazoo and got the general picture.
 A simple client example #!/usr/bin/python import logging from time import sleep from kazoo.client import KazooClient # print log to console logging.</description>
     </item>
     <item>
       <title>The K-th Element in Algorithms</title>
-      <link>http://localhost:1313/posts/2014-03-02-the-k-the-number-in-algorithm/</link>
+      <link>https://openinx.github.io/posts/2014-03-02-the-k-the-number-in-algorithm/</link>
       <pubDate>Sun, 02 Mar 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-03-02-the-k-the-number-in-algorithm/</guid>
+      <guid>https://openinx.github.io/posts/2014-03-02-the-k-the-number-in-algorithm/</guid>
       <description>Source code and related articles are available here.
 This article discusses the K-th largest or K-th smallest element in a sequence. Since the K-th largest can be reduced to finding the (N−K+1)-th smallest (where N is the sequence length), we focus on the K-th smallest element.
 Problems covered in this article:
@@ -253,9 +253,9 @@ Given an integer sequence, find the K-th smallest element. Given an integer sequ
     </item>
     <item>
       <title>How Redis Implements Its Dictionary</title>
-      <link>http://localhost:1313/posts/2014-02-13-the-implement-of-redis-dict/</link>
+      <link>https://openinx.github.io/posts/2014-02-13-the-implement-of-redis-dict/</link>
       <pubDate>Thu, 13 Feb 2014 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2014-02-13-the-implement-of-redis-dict/</guid>
+      <guid>https://openinx.github.io/posts/2014-02-13-the-implement-of-redis-dict/</guid>
       <description>Hash Table
 A hash table is an array of size buckets, table[0...size-1]. Hashing an object yields an index; we store the object in table[value]. When a bucket holds multiple objects, they are chained into a linked list. This collision strategy is called separate chaining.
 Load Factor
@@ -263,18 +263,18 @@ If a hash table has size buckets and used stored elements, used / size is the lo
     </item>
     <item>
       <title>Plane Sweep Techniques in ACM Programming Contests</title>
-      <link>http://localhost:1313/posts/2013-01-01-plane-sweep-thinking/</link>
+      <link>https://openinx.github.io/posts/2013-01-01-plane-sweep-thinking/</link>
       <pubDate>Tue, 01 Jan 2013 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2013-01-01-plane-sweep-thinking/</guid>
+      <guid>https://openinx.github.io/posts/2013-01-01-plane-sweep-thinking/</guid>
       <description>Abstract: Plane sweep is widely used in computational geometry, computer graphics, grid computing, and related areas. Many classic algorithms use plane sweep to greatly reduce time complexity — e.g. segment intersection, union of axis-aligned rectangle perimeters, rectangle intersection, spatial collision detection, Voronoi diagram construction, closest pair of points, and more.
 This article introduces several plane sweep algorithms commonly used in ACM programming contests. By purpose, they fall into:
 Data aggregation; Detecting geometric positional relationships; Closest pair of points.</description>
     </item>
     <item>
       <title>My Public Talks</title>
-      <link>http://localhost:1313/posts/2012-01-01-my-share/</link>
+      <link>https://openinx.github.io/posts/2012-01-01-my-share/</link>
       <pubDate>Sun, 01 Jan 2012 13:27:08 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2012-01-01-my-share/</guid>
+      <guid>https://openinx.github.io/posts/2012-01-01-my-share/</guid>
       <description>2021.01.08 Flink Forward Asia 2021 Beijing: The Best Practice of Integrating Apache Flink with Apache Iceberg 2021.04.25 Flink+Iceberg Shanghai Meetup: How Flink and Iceberg Solve the Challenges of Data Lake Ingestion 2020.12.15 Flink Forward Asia 2020 Beijing: How to Analyze CDC Data in Iceberg Data Lake Using Flink, Blog 2019.07.20 HBaseConAsia 2019 Beijing: Further GC optimization for HBase 2.x: Reading HFileBlock into offheap directly. 2018.10.18 Internal Xiaomi talk on the HBase read path PDF 2018.</description>
     </item>
   </channel>
