@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 11 May 2025 20:22:24 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:40:00 -0800</lastBuildDate>
     <atom:link href="https://openinx.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Education</title>
+      <link>https://openinx.github.io/tags/education/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://openinx.github.io/tags/education/</guid>
+      <description></description>
+    </item>
     <item>
       <title>AI</title>
       <link>https://openinx.github.io/tags/ai/</link>

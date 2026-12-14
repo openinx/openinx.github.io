@@ -2,177 +2,189 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://openinx.github.io/</loc>
-    <lastmod>2025-10-04T20:47:06-07:00</lastmod>
+    <loc>http://localhost:1313/posts/2026-12-13-a-story-of-a-qr-code/</loc>
+    <lastmod>2026-12-13T19:40:00-08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/</loc>
-    <lastmod>2025-10-04T20:47:06-07:00</lastmod>
+    <loc>http://localhost:1313/tags/education/</loc>
+    <lastmod>2026-12-13T19:40:00-08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/ai/</loc>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-13T19:40:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-13T19:40:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-13T19:40:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/ai/</loc>
     <lastmod>2025-05-11T20:22:24-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/databricks/</loc>
+    <loc>http://localhost:1313/tags/databricks/</loc>
     <lastmod>2025-05-11T20:22:24-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/saas/</loc>
+    <loc>http://localhost:1313/tags/saas/</loc>
     <lastmod>2025-05-11T20:22:24-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/</loc>
+    <loc>http://localhost:1313/posts/2025-05-11-new-us-saas/</loc>
     <lastmod>2025-05-11T20:22:24-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2025-05-11-new-us-saas/</loc>
-    <lastmod>2025-05-11T20:22:24-07:00</lastmod>
-  </url><url>
-    <loc>https://openinx.github.io/tags/bytedance/</loc>
+    <loc>http://localhost:1313/tags/bytedance/</loc>
     <lastmod>2025-05-04T23:16:23-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/career/</loc>
+    <loc>http://localhost:1313/tags/career/</loc>
     <lastmod>2025-05-04T23:16:23-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/data/</loc>
+    <loc>http://localhost:1313/tags/data/</loc>
     <lastmod>2025-05-04T23:16:23-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2025-05-04-review-bytedance-journey/</loc>
+    <loc>http://localhost:1313/posts/2025-05-04-review-bytedance-journey/</loc>
     <lastmod>2025-05-04T23:16:23-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/bigdata/</loc>
+    <loc>http://localhost:1313/tags/bigdata/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/datalake/</loc>
+    <loc>http://localhost:1313/tags/datalake/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/iceberg/</loc>
+    <loc>http://localhost:1313/tags/iceberg/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2025-04-11-iceberg-summit-2025-2/</loc>
+    <loc>http://localhost:1313/posts/2025-04-11-iceberg-summit-2025-2/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/lakehouse/</loc>
+    <loc>http://localhost:1313/tags/lakehouse/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/summit/</loc>
+    <loc>http://localhost:1313/tags/summit/</loc>
     <lastmod>2025-04-11T21:56:43-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2025-04-10-iceberg-summit-2025-1/</loc>
+    <loc>http://localhost:1313/posts/2025-04-10-iceberg-summit-2025-1/</loc>
     <lastmod>2025-04-10T17:12:24-07:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
     <lastmod>2022-07-17T11:07:35+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/database/</loc>
+    <loc>http://localhost:1313/tags/database/</loc>
     <lastmod>2022-07-01T12:00:24+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2022-07-01-realtime-update-in-columar-table/</loc>
+    <loc>http://localhost:1313/posts/2022-07-01-realtime-update-in-columar-table/</loc>
     <lastmod>2022-07-01T12:00:24+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/storage-engine/</loc>
+    <loc>http://localhost:1313/tags/storage-engine/</loc>
     <lastmod>2022-07-01T12:00:24+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/transaction/</loc>
+    <loc>http://localhost:1313/tags/transaction/</loc>
     <lastmod>2022-07-01T12:00:24+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-10-26-pingcap-hackthon2019/</loc>
+    <loc>http://localhost:1313/posts/2019-10-26-pingcap-hackthon2019/</loc>
     <lastmod>2019-10-26T13:16:43+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-09-10-tuning-the-hbase-2-write-performance/</loc>
+    <loc>http://localhost:1313/posts/2019-09-10-tuning-the-hbase-2-write-performance/</loc>
     <lastmod>2019-09-10T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/hbase/</loc>
+    <loc>http://localhost:1313/tags/hbase/</loc>
     <lastmod>2019-09-10T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/apache/</loc>
+    <loc>http://localhost:1313/tags/apache/</loc>
     <lastmod>2019-09-06T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-07-15-future-work-for-hbase2.x/</loc>
+    <loc>http://localhost:1313/posts/2019-07-15-future-work-for-hbase2.x/</loc>
     <lastmod>2019-09-06T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-09-06-hbase-princple-and-practice/</loc>
+    <loc>http://localhost:1313/posts/2019-09-06-hbase-princple-and-practice/</loc>
     <lastmod>2019-09-06T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-07-08-hbaseconasia2019-is-coming/</loc>
+    <loc>http://localhost:1313/posts/2019-07-08-hbaseconasia2019-is-coming/</loc>
     <lastmod>2019-07-08T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-07-02-blog-for-filter-list/</loc>
+    <loc>http://localhost:1313/posts/2019-07-02-blog-for-filter-list/</loc>
     <lastmod>2019-07-02T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-06-29-nebula-meetup/</loc>
+    <loc>http://localhost:1313/posts/2019-06-29-nebula-meetup/</loc>
     <lastmod>2019-06-29T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-06-23-offheap-block-reading/</loc>
+    <loc>http://localhost:1313/posts/2019-06-23-offheap-block-reading/</loc>
     <lastmod>2019-06-23T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/jvm/</loc>
+    <loc>http://localhost:1313/tags/jvm/</loc>
     <lastmod>2019-06-23T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2019-02-23-netty-memory-management/</loc>
+    <loc>http://localhost:1313/posts/2019-02-23-netty-memory-management/</loc>
     <lastmod>2019-02-23T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2018-06-18-hbaseconwest2018/</loc>
+    <loc>http://localhost:1313/posts/2018-06-18-hbaseconwest2018/</loc>
     <lastmod>2018-06-18T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2017-10-22-become-hbase-committer/</loc>
+    <loc>http://localhost:1313/posts/2017-10-22-become-hbase-committer/</loc>
     <lastmod>2017-10-22T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/distribute/</loc>
+    <loc>http://localhost:1313/tags/distribute/</loc>
     <lastmod>2017-06-28T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2016-06-21-hbase-balance/</loc>
+    <loc>http://localhost:1313/posts/2016-06-21-hbase-balance/</loc>
     <lastmod>2017-06-28T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2017-06-28-hbaseconwest2017/</loc>
+    <loc>http://localhost:1313/posts/2017-06-28-hbaseconwest2017/</loc>
     <lastmod>2017-06-28T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2016-06-13-hbase-replicate-hlog/</loc>
+    <loc>http://localhost:1313/posts/2016-06-13-hbase-replicate-hlog/</loc>
     <lastmod>2016-06-13T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/mvcc/</loc>
+    <loc>http://localhost:1313/tags/mvcc/</loc>
     <lastmod>2015-12-13T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/mysql/</loc>
+    <loc>http://localhost:1313/tags/mysql/</loc>
     <lastmod>2015-12-13T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2015-12-13-ft-mvcc/</loc>
+    <loc>http://localhost:1313/posts/2015-12-13-ft-mvcc/</loc>
     <lastmod>2015-12-13T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/tokudb/</loc>
+    <loc>http://localhost:1313/tags/tokudb/</loc>
     <lastmod>2015-11-25T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2015-11-25-ft-index-implement/</loc>
+    <loc>http://localhost:1313/posts/2015-11-25-ft-index-implement/</loc>
     <lastmod>2015-11-25T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2015-02-02-vitess-analysis/</loc>
+    <loc>http://localhost:1313/posts/2015-02-02-vitess-analysis/</loc>
     <lastmod>2015-02-02T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/algorithm/</loc>
+    <loc>http://localhost:1313/tags/algorithm/</loc>
     <lastmod>2014-09-16T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-09-16-google-apac-2015-test-round-b/</loc>
+    <loc>http://localhost:1313/posts/2014-09-16-google-apac-2015-test-round-b/</loc>
     <lastmod>2014-09-16T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-08-17-leveldb-compaction/</loc>
+    <loc>http://localhost:1313/posts/2014-08-17-leveldb-compaction/</loc>
     <lastmod>2014-09-16T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-07-20-leetcode-151-finished/</loc>
+    <loc>http://localhost:1313/posts/2014-07-20-leetcode-151-finished/</loc>
     <lastmod>2014-07-20T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-06-07-learning-from-kazoo/</loc>
+    <loc>http://localhost:1313/posts/2014-06-07-learning-from-kazoo/</loc>
     <lastmod>2014-06-07T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-03-02-the-k-the-number-in-algorithm/</loc>
+    <loc>http://localhost:1313/posts/2014-03-02-the-k-the-number-in-algorithm/</loc>
     <lastmod>2014-03-02T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2014-02-13-the-implement-of-redis-dict/</loc>
+    <loc>http://localhost:1313/posts/2014-02-13-the-implement-of-redis-dict/</loc>
     <lastmod>2014-02-13T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2013-01-01-plane-sweep-thinking/</loc>
+    <loc>http://localhost:1313/posts/2013-01-01-plane-sweep-thinking/</loc>
     <lastmod>2013-01-01T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/posts/2012-01-01-my-share/</loc>
+    <loc>http://localhost:1313/posts/2012-01-01-my-share/</loc>
     <lastmod>2012-01-01T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/tags/share/</loc>
+    <loc>http://localhost:1313/tags/share/</loc>
     <lastmod>2012-01-01T13:27:08+08:00</lastmod>
   </url><url>
-    <loc>https://openinx.github.io/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/curiosity/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/kids/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/parenting/</loc>
   </url>
 </urlset>
